@@ -1,0 +1,37 @@
+{
+    "name": "tosvg/tosvg-php",
+    "description": "Official PHP SDK for the ToSVG API — Convert images to SVG, remove backgrounds, and resize images.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["tosvg", "svg", "image", "convert", "background-removal", "resize", "api", "sdk"],
+    "homepage": "https://tosvg.com",
+    "authors": [
+        {
+            "name": "ToSVG",
+            "email": "support@tosvg.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.0",
+        "psr/log": "^2.0|^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ToSVG\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ToSVG\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
